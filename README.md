@@ -1,3 +1,6 @@
+INTERN ID : CITS2106
+
+
 # Chat Hub - Real-time Collaborative Chat Application
 A standalone, premium, and visually stunning real-time messaging application designed with a sleek glassmorphic dark theme. It features a complete user authentication cycle (secure registration and login), channel-based room routing, online status indicators, and live typing alerts.
 ---
