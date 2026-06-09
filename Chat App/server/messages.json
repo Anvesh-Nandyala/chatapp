@@ -1,0 +1,34 @@
+{
+  "lobby": [
+    {
+      "id": "user-1781000218316-ad0j",
+      "username": "AstroCoder",
+      "text": "Hello world, real-time connection verified!",
+      "timestamp": "2026-06-09T10:16:58.316Z",
+      "type": "user"
+    }
+  ],
+  "dev-chat": [
+    {
+      "id": "user-1781000247121-he79",
+      "username": "hulk",
+      "text": "hi",
+      "timestamp": "2026-06-09T10:17:27.121Z",
+      "type": "user"
+    },
+    {
+      "id": "user-1781000288668-9b44",
+      "username": "spiderman",
+      "text": "hey wasup",
+      "timestamp": "2026-06-09T10:18:08.668Z",
+      "type": "user"
+    },
+    {
+      "id": "user-1781000297056-4plk",
+      "username": "hulk",
+      "text": "ntg bruh",
+      "timestamp": "2026-06-09T10:18:17.056Z",
+      "type": "user"
+    }
+  ]
+}
