@@ -234,7 +234,7 @@ export default function App() {
             <p className="text-xs text-gray-500 mt-2 leading-relaxed">
               {authMode === 'login' 
                 ? 'Welcome back! Sign in to join your chat rooms.' 
-                : 'Get started by creating your secure messaging account.'}
+                : 'Sign Up.'}
             </p>
           </div>
 
