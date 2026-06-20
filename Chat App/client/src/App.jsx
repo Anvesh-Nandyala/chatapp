@@ -229,7 +229,7 @@ export default function App() {
               <MessageSquare size={28} />
             </div>
             <h2 className="text-2xl font-black font-sans bg-gradient-to-r from-white via-white to-indigo-400 bg-clip-text text-transparent">
-              {authMode === 'login' ? 'Sign In to Chat Hub' : 'Create Chat Hub Account'}
+              {authMode === 'login' ? 'Sign In to Chat Hub' : 'Sign Up'}
             </h2>
             <p className="text-xs text-gray-500 mt-2 leading-relaxed">
               {authMode === 'login' 
